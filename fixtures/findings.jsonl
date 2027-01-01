@@ -1,0 +1,2 @@
+{"file": "src/kex.py", "line": 8, "rule": "P-256", "snippet": "return ec.generate_private_key(ec.SECP256R1())", "context": "def make_ecdh_key():\n    return ec.generate_private_key(ec.SECP256R1())"}
+{"path": "src/legacy_hash.py", "lineno": 8, "algorithm": "SHA-1", "code": "return hashlib.sha1(data).hexdigest()", "surrounding": "import hashlib\n\ndef fingerprint(data: bytes) -> str:\n    return hashlib.sha1(data).hexdigest()"}

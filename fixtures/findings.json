@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "id": "json-rsa-usage",
+      "file": "src/session.py",
+      "line": 9,
+      "rule": "RSA",
+      "snippet": "private_key = rsa.generate_private_key(public_exponent=65537, key_size=2048)",
+      "context": "def issue_session_key():\n    private_key = rsa.generate_private_key(public_exponent=65537, key_size=2048)\n    return private_key"
+    },
+    {
+      "id": "json-rsa-docs",
+      "file": "docs/crypto-notes.md",
+      "line": 3,
+      "rule": "RSA",
+      "snippet": "This sample document mentions RSA, ECDSA, and Diffie-Hellman for readers.",
+      "context": "This sample document mentions RSA, ECDSA, and Diffie-Hellman for readers.\nIt is documentation, not a cryptographic implementation."
+    },
+    {
+      "id": "json-aes128",
+      "file": "src/storage.py",
+      "line": 9,
+      "rule": "AES-128",
+      "snippet": "key = os.urandom(16)  # AES-128",
+      "context": "# AES-128 for data at rest in this synthetic sample.\n    key = os.urandom(16)  # AES-128"
+    }
+  ]
+}
